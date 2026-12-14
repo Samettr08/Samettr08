@@ -161,5 +161,6 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Samettr08)
 [![Nopusbyedpi](https://img.shields.io/badge/Nopusbyedpi_v1.1-000000?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/Samettr08/Nopusbyedpi)
+[![Website](https://img.shields.io/badge/nopusdevelopment.com.tr-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://nopusdevelopment.com.tr)
 
 </div>
